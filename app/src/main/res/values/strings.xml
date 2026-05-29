@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FilmTok</string>
+
+    <!-- Нижняя навигация -->
+    <string name="nav_settings">Настройки</string>
+    <string name="nav_favorites">Любимое</string>
+    <string name="nav_main">Основной</string>
+    <string name="nav_filters">Фильтры</string>
+
+    <!-- Главный экран -->
+    <string name="scroll_hint">Листайте вверх/вниз</string>
+    <string name="empty_movies">По этим фильтрам фильмов не найдено.\nПопробуйте изменить настройки.</string>
+    <string name="watch_online">Смотреть онлайн</string>
+    <string name="cast_title">В РОЛЯХ</string>
+
+    <!-- Экран Избранное -->
+    <string name="favorites_title">Моё любимое</string>
+    <string name="tab_movies">Фильмы</string>
+    <string name="tab_actors">Актеры</string>
+    <string name="hint_actor_movies">Нажмите на актера, чтобы увидеть его фильмы</string>
+    <string name="watch_btn_short">Смотреть</string>
+    <string name="cast_btn_short">В ролях</string>
+
+    <!-- Экран Фильтры -->
+    <string name="filters_title">Настройка ленты</string>
+    <string name="search_actor_label">Поиск по актерам:</string>
+    <string name="search_actor_hint">Введите имя...</string>
+    <string name="select_genres_label">Выберите жанры:</string>
+    <string name="min_rating_label">Минимальный рейтинг: %1$.1f</string>
+    <string name="min_year_label">Минимальный год: %1$d</string>
+    <string name="min_rating_default">Минимальный рейтинг: 0.0</string>
+    <string name="min_year_default">Минимальный год: 2000</string>
+    <string name="btn_reset">СБРОС</string>
+    <string name="btn_apply">ПРИМЕНИТЬ</string>
+
+    <!-- Экран Настройки -->
+    <string name="settings_title">Настройки</string>
+    <string name="language_en">Язык приложения</string>
+    <string name="theme_dark">Темная тема</string>
+    <string name="settings_data">Данные</string>
+    <string name="clear_favorites">Очистить список любимых</string>
+    <string name="favorites_cleared">Список избранного очищен</string>
+    <string name="app_footer">FilmTok v1.1\nРазработано для любителей кино</string>
+
+    <!-- Всплывающие шторки (Bottom Sheets) -->
+    <string name="movies_by_actor">Фильмы: %1$s</string>
+    <string name="movies_by_actor_default">Фильмы актера</string>
+    <string name="hint_click_movie">Нажмите на фильм, чтобы смотреть онлайн</string>
+    <string name="movies_not_found">Фильмы не найдены</string>
+
+    <!-- Форматирование данных -->
+    <string name="movie_info_format">%1$d  |  %2$s  |  %3$.1f ★</string>
+</resources>

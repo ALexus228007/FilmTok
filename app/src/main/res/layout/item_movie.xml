@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:cardBackgroundColor="#000000"
+    app:cardCornerRadius="0dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- 1. Постер фильма -->
+        <ImageView
+            android:id="@+id/ivPoster"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitCenter"
+            android:src="@drawable/film_placeholder" />
+
+        <!-- 2. Затемняющий градиент снизу -->
+        <View
+            android:id="@+id/bottomGradient"
+            android:layout_width="match_parent"
+            android:layout_height="500dp"
+            android:background="@drawable/bottom_gradient"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <!-- 3. НАСТРОЙКА ПОЛОЖЕНИЯ КНОПОК (Guideline) -->
+        <!-- Поменяйте 0.6 на другое число (от 0.1 до 0.9), чтобы двигать кнопки вверх/вниз -->
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guideButtons"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.6" />
+
+        <!-- 4. КНОПКИ ДЕЙСТВИЙ (ПРИВЯЗАНЫ К ЛИНИИ) -->
+
+        <!-- Кнопка "Сердце" (Лайк) -->
+        <ImageButton
+            android:id="@+id/btnLike"
+            android:layout_width="55dp"
+            android:layout_height="55dp"
+            android:layout_marginEnd="8dp"
+            android:padding="10dp"
+            android:scaleType="fitCenter"
+            android:background="@android:color/transparent"
+            android:src="@drawable/heart"
+            app:layout_constraintTop_toBottomOf="@id/guideButtons"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Кнопка "Глазик" (Скрытие интерфейса) -->
+        <ImageButton
+            android:id="@+id/btnEye"
+            android:layout_width="55dp"
+            android:layout_height="55dp"
+            android:layout_marginEnd="8dp"
+            android:layout_marginBottom="8dp"
+            android:padding="12dp"
+            android:scaleType="fitCenter"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/eye"
+            app:layout_constraintBottom_toTopOf="@id/btnLike"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:tint="#FFFFFF" />
+
+        <!-- 5. ИНФОРМАЦИЯ О ФИЛЬМЕ (ВНИЗУ) -->
+
+        <!-- Кнопка "Смотреть онлайн" -->
+        <Button
+            android:id="@+id/btnSearch"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_margin="16dp"
+            android:backgroundTint="@color/accent_color"
+            android:text="@string/watch_online"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <!-- Кнопка "В ролях" -->
+        <Button
+            android:id="@+id/btnCast"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="#44FFFFFF"
+            android:text="@string/cast_title"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            app:cornerRadius="20dp"
+            app:layout_constraintBottom_toTopOf="@id/btnSearch"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Описание -->
+        <TextView
+            android:id="@+id/tvDescription"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="12dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="#EEEEEE"
+            android:textSize="14sp"
+            app:layout_constraintBottom_toTopOf="@id/btnCast"
+            app:layout_constraintEnd_toStartOf="@id/btnLike"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Год | Страна | Рейтинг -->
+        <TextView
+            android:id="@+id/tvInfo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="8dp"
+            android:textColor="#CCCCCC"
+            android:textSize="15sp"
+            app:layout_constraintBottom_toTopOf="@id/tvDescription"
+            app:layout_constraintEnd_toStartOf="@id/btnLike"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Заголовок -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="4dp"
+            android:textColor="#FFFFFF"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toTopOf="@id/tvInfo"
+            app:layout_constraintEnd_toStartOf="@id/btnLike"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Жанры -->
+        <TextView
+            android:id="@+id/tvGenres"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="4dp"
+            android:textColor="@color/accent_color"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toTopOf="@id/tvTitle"
+            app:layout_constraintEnd_toStartOf="@id/btnLike"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Группа для скрытия интерфейса -->
+        <androidx.constraintlayout.widget.Group
+            android:id="@+id/uiGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:constraint_referenced_ids="tvTitle,tvInfo,tvGenres,btnCast,btnSearch,btnLike,btnEye,tvDescription,bottomGradient" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>
